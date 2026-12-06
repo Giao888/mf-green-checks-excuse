@@ -8,13 +8,13 @@ the code, never the excuses deployed with it.
 import os
 
 TEXT = (
-    "All checks passed and production still fell over \u2014 the "
-    "pipeline was green because it only ever tested the code, never "
-    "the excuses we deployed with it."
+    "All checks passed, production still fell over \u2014 the pipeline "
+    "was green because it only ever tested the code, never the "
+    "excuses we shipped."
 )
 
 OUTPUT_NAME = "entry.txt"
-MAX_CHARS = 280
+MAX_CHARS = 140
 
 
 def entry_text():
